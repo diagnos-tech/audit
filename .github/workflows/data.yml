@@ -43,7 +43,7 @@ jobs:
 
       # For `verify release -cosign` and `verify all -cosign`: archived release evidence is
       # re-checked with the same tool anyone can run (VERIFY.md).
-      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
           cosign-release: v3.1.3
 
